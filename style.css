@@ -81,6 +81,23 @@ body {
   display: inline-block;
 }
 
+.author-link {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-family);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-decoration: none;
+  pointer-events: auto;
+  transition: color 0.15s ease;
+}
+
+.author-link:hover,
+.author-link:focus-visible {
+  color: var(--accent);
+}
+
 /* Stage & Screens: Centered vertically and horizontally with zero offset */
 .stage-container {
   width: 100%;
